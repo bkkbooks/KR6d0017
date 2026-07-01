@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6d0017/x/v1/juan/0
+seq: 0
+front:
+  text: 法華經疏義纘目次卷第一序品第一卷第二序品之餘卷第三本序品之餘釋別序卷第三末方便品第二卷第四譬喻品第三信解品第四藥草喻品第五授記品第六化城喻品第七卷第五化城喻品之餘五百弟子品第八授學無學品第九法師品第十寶塔品第十一達多品第十二持品第十三安樂行品第十四涌出品第十五壽量品第十六卷第六分別品第七隨喜品第十八法師功德品第十九不輕品第二十神力品第二十一囑纍品第二十二藥王品第二十三妙音品第二十四觀音品第二十五陀羅尼品第二十六妙莊嚴品第二十七普賢品第二十八跋法華經疏義纘目次終
+  hash: sha256:7dca8bfe35210fdf6938c25d2fdb3b8131ecf887bbc15e5da9fad927234d70e0
+  markers:
+  - {type: 其他, offset: 0, content: 法華經疏義纘目次, id: KR6d0017_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華經疏義纘
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X29/X29n0594.xml
+    old_id: X29n0594
+hash: sha256:bf396c8bf5b026d971179627e17d4361d0efde23af621f99bdbc741c9613595f
