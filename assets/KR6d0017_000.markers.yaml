@@ -133,6 +133,7 @@ markers:
   - {type: xml-element, offset: 164, content: '', id: itemX29p0001b0301, name: item, role: open, attrs: {'xml:id': itemX29p0001b0301}}
   - {type: xml-element, offset: 171, content: '', id: itemX29p0001b0301_end, name: item, role: close, attrs: {'xml:id': itemX29p0001b0301}}
   - {type: xml-element, offset: 171, content: '', id: itemX29p0001b0308, name: item, role: open, attrs: {'xml:id': itemX29p0001b0308}}
+  - {type: substitution, offset: 172, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20807}}
   - {type: xml-element, offset: 178, content: '', id: itemX29p0001b0308_end, name: item, role: close, attrs: {'xml:id': itemX29p0001b0308}}
   - {type: line-break, offset: 178, content: '', id: KR6d0017_X_000-0001b04, ed: X, 'n': 0001b04}
   - {type: line-break, offset: 178, content: '', id: KR6d0017_X_000-0369b07, ed: R045, 'n': 0369b07}
@@ -155,6 +156,7 @@ markers:
   - {type: line-break, offset: 222, content: '', id: KR6d0017_X_000-0001b07, ed: X, 'n': 0001b07}
   - {type: line-break, offset: 222, content: '', id: KR6d0017_X_000-0369b10, ed: R045, 'n': 0369b10}
   - {type: xml-element, offset: 222, content: '', id: itemX29p0001b0701, name: item, role: open, attrs: {'xml:id': itemX29p0001b0701}}
+  - {type: substitution, offset: 222, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: xml-element, offset: 223, content: '', id: itemX29p0001b0701_end, name: item, role: close, attrs: {'xml:id': itemX29p0001b0701}}
   - {type: xml-element, offset: 223, content: '', id: KR6d0017_X_000-bkkxmlele17, name: list, role: close, attrs: {rend: no-marker}}
   - {type: xml-element, offset: 223, content: '', id: itemX29p0001a2401_end, name: item, role: close, attrs: {'xml:id': itemX29p0001a2401}}
@@ -256,4 +258,4 @@ markers:
   - {type: variant, offset: 18538, length: 1, content: 已, 卍續: 巳}
   body: []
   back: []
-hash: sha256:58ae6c8b8d87e282f34b3b300503fa9c7e57d4313c9356f5fd7e1d972de3a4bb
+hash: sha256:d11853c4c9cca2cf05e4e0be8baf7fb916220757bace27e94943f67bed24a238
