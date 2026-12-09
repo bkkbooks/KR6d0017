@@ -8,8 +8,8 @@ body:
   hash: sha256:b2e53d6b4b979d66979a732e7daec7a4d1629a3279bd59d12be4402a84f5fb2c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天台法華疏義纘卷第一, id: KR6d0017_X_001-juan-start, juan_n: '001', jhead: 天台法華疏義纘卷第一}
-  - {type: 其他, offset: 7, content: 經題, id: KR6d0017_X_001-mulu-1, level: '1'}
-  - {type: 其他, offset: 4922, content: 序品第一, id: KR6d0017_X_001-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7, content: 經題, id: KR6d0017_X_001-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4922, content: 序品第一, id: KR6d0017_X_001-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 22482, content: 天台法華疏義纘卷第一, id: KR6d0017_X_001-juan-end, juan_n: '001', jhead: 天台法華疏義纘卷第一}
 metadata:
   title: 法華經疏義纘
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X29/X29n0594.xml
     old_id: X29n0594
-hash: sha256:1ceba4fc0a88bdb82446eba43ae7cd842178dd689b9e0c78e2f0e0edf906714e
+hash: sha256:2d2ca6b61df48c4c536f6de5ae14c9cd7d99521003e85ec4477c788e79ee319c
