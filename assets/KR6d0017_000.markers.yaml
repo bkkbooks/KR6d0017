@@ -56,6 +56,7 @@ markers:
   - {type: line-break, offset: 150, content: '', id: KR6d0017_X_000-0369b05, ed: R045, 'n': 0369b05}
   - {type: line-break, offset: 164, content: '', id: KR6d0017_X_000-0001b03, ed: X, 'n': 0001b03}
   - {type: line-break, offset: 164, content: '', id: KR6d0017_X_000-0369b06, ed: R045, 'n': 0369b06}
+  - {type: substitution, offset: 172, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769', entry: vf-20807}}
   - {type: line-break, offset: 178, content: '', id: KR6d0017_X_000-0001b04, ed: X, 'n': 0001b04}
   - {type: line-break, offset: 178, content: '', id: KR6d0017_X_000-0369b07, ed: R045, 'n': 0369b07}
   - {type: line-break, offset: 192, content: '', id: KR6d0017_X_000-0001b05, ed: X, 'n': 0001b05}
@@ -64,6 +65,7 @@ markers:
   - {type: line-break, offset: 207, content: '', id: KR6d0017_X_000-0369b09, ed: R045, 'n': 0369b09}
   - {type: line-break, offset: 222, content: '', id: KR6d0017_X_000-0001b07, ed: X, 'n': 0001b07}
   - {type: line-break, offset: 222, content: '', id: KR6d0017_X_000-0369b10, ed: R045, 'n': 0369b10}
+  - {type: substitution, offset: 222, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769', entry: vf-19443}}
   - {type: line-break, offset: 223, content: '', id: KR6d0017_X_000-0001b08, ed: X, 'n': 0001b08}
   - {type: line-break, offset: 223, content: '', id: KR6d0017_X_000-0369b11, ed: R045, 'n': 0369b11}
   - {type: line-break, offset: 223, content: '', id: KR6d0017_X_000-0001b09, ed: X, 'n': 0001b09}
@@ -85,4 +87,4 @@ markers:
   - {type: line-break, offset: 232, content: '', id: KR6d0017_X_000-0370a01, ed: R045, 'n': 0370a01}
   body: []
   back: []
-hash: sha256:fcfc7decd139c8a710b3cc80f6858bbae20f39263589b6e63d264a6a7c235e67
+hash: sha256:40ee3add5f1908ce8e48bf1e0c63965a49a366205a7ea9c0a3b4bcacdb8ad4b1
